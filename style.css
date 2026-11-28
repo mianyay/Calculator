@@ -99,16 +99,16 @@ button:active {
 #pen_size::-webkit-slider-thumb {
     -webkit-appearance: none;
     appearance: none;
-    width: 15px;
-    height: 15px;
+    width: var(--thumb_size, 15px);
+    height: var(--thumb_size, 15px);
     border-radius: 50%;
-    background: rgb(82, 79, 79);
+    background: var(--thumb_colour, rgb(82, 79, 79));
     cursor: pointer;
 }
 
 #pen_size::-moz-range-thumb {
-    width: 25px;
-    height: 25px;
+    width: var(--thumb_size, 15px);
+    height: var(--thumb_size, 15px);
     border-radius: 50%;
     background: rgb(82, 79, 79);
     cursor: pointer;

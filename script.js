@@ -1,7 +1,7 @@
 const display = document.getElementById("display")
 const board = document.getElementById("board")
 const pen = board.getContext("2d");
-const color_picker = document.getElementById("pen_colour");
+const colour_picker = document.getElementById("pen_colour");
 const pen_sizing = document.getElementById("pen_size");
 
 let drawing = false;
@@ -191,11 +191,13 @@ function erase() {
 } 
 
 function changepencolour() {
-    pen.strokeStyle = color_picker.value
+    pen.strokeStyle = colour_picker.value
+    pen_sizing.style.setProperty("--thumb_colour", colour_picker.value)
 }
 
 function slider() {
     pen.lineWidth = pen_sizing.value;
+    pen_sizing.style.setProperty("--thumb_size", Math.max(pen_sizing.value, 8) + "px")
 }
 
 function resize_board() {
